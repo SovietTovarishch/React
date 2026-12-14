@@ -91,7 +91,7 @@ function Profile() {
                         Опубликовать
                     </button>
                 </form>
-                <button onClick={clearPosts}>Удалить все посты</button>
+                <button className="delete-button" onClick={clearPosts}>Удалить все посты</button>
                 
                 {posts.length > 0 ? (posts.map((post) => (
                     <Post
